@@ -72,7 +72,7 @@ BURST_SIZE = 128
 # Minimum time gap (seconds) between individual packets within a burst. Controls 
 # raw transmission speed. Too low (<0.00005) causes hardware/driver drops; too 
 # high reduces vulnerability-test efficiency. Adjust based on your adapter's TX capabilities.
-INTER_PACKET_GAP = 0.0001
+INTER_PACKET_GAP = 0.00005	# 0.0001 Default
 
 # Global rate limiter: maximum packets per second across all bursts. Prevents 
 # adapter overheating, driver crashes, or immediate AP firmware resets. Increase 
@@ -82,7 +82,7 @@ PACKETS_PER_SECOND_LIMIT = 1000000     # Effectively disabled for maximum throug
 # Delay (seconds) between consecutive bursts. Lower values (e.g., 0.05-0.3) increase 
 # DoS intensity and stress the AP state machine faster, but may flood console logs. 
 # Higher values (1.0+) allow partial AP state recovery and keep output readable.
-LOG_DELAY_BETWEEN_BURSTS = 0.05
+LOG_DELAY_BETWEEN_BURSTS = 0.005	# 0.05 Default
 
 # Delay (seconds) between starting different vulnerability processes/adapters in the
 # orchestrator. Prevents simultaneous channel switches and scanner conflicts. 
