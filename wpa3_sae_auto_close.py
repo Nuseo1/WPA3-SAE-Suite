@@ -105,7 +105,7 @@ SAE_GROUP_LENGTHS = {
 # ==============================================================================
 TARGET_BSSID_6GHZ   = ""     		       # Replace with actual 6GHz BSSID
 TARGET_BSSID_5GHZ   = "AA:BB:CC:DD:EE:11"      # Replace with actual 5GHz BSSID
-TARGET_BSSID_5GHZ   = "AA:BB:CC:DD:EE:12"      # Replace with actual 5GHz BSSID
+TARGET_BSSID_2_4GHZ = "AA:BB:CC:DD:EE:12"      # Replace with actual 2.4GHz BSSID
 
 # ==============================================================================
 # SAE PARAMETERS - GROUP-AWARE DICTIONARIES (Groups 19-24)
